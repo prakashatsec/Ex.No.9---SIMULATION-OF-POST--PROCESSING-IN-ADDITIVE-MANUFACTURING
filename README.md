@@ -33,6 +33,11 @@
 
 ## OUTPUT :
 <img width="742" height="692" alt="Screenshot 2026-12-03 161023" src="https://github.com/user-attachments/assets/c9c3473a-5f56-41c3-9af7-35b9d4d88399" />
+
+
+
+
+
 ### Name:prakashraj s
 ### Register Number:26018956
 
